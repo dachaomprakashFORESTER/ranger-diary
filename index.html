@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ranger DIARY</title>
+    <script>
+      // Shim for libraries that expect Node-like environments
+      window.global = window;
+      window.process = { 
+        env: { NODE_ENV: 'production' },
+        nextTick: function(cb) { setTimeout(cb, 0); }
+      };
+      // Buffer shim often required by document generation libraries
+      window.Buffer = window.Buffer || {
+        isBuffer: () => false,
+        from: () => [],
+        alloc: () => []
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "date-fns": "https://esm.sh/date-fns@4.1.0",
+    "lucide-react": "https://esm.sh/lucide-react@0.469.0",
+    "docx": "https://esm.sh/docx@9.1.0",
+    "file-saver": "https://esm.sh/file-saver@2.0.5",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+  </head>
+  <body class="bg-slate-50 min-h-screen text-slate-900">
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+  </body>
+</html>

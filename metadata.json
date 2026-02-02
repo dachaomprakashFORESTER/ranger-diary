@@ -1,0 +1,5 @@
+{
+  "name": "Forest Ranger DIARY",
+  "description": "A professional tour diary management application for forest officers to track daily routines and export them into standardized Word document reports.",
+  "requestFramePermissions": []
+}
